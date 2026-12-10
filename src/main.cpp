@@ -1,9 +1,20 @@
 #include <iostream>
+#include "Position.hpp"
+#include "Plateau.hpp"
 
-int main() {
-    std::cout << "Bienvenue dans le jeu du Snake!" << std::endl;
-    std::cout << "Projet C++ - IMAC" << std::endl;
-    std::cout << "Le jeu va commencer" << std::endl;
+int main() { 
+Plateau plateau = {30, 15};
+Position tete = {5,3};
 
-    return 0;
+for (int y = 0; y < plateau.height; y++){
+    for (int x = 0; x < plateau.width; x++){
+    if (y == 0 || y == plateau.height - 1 || x == 0 || x == plateau.width - 1){
+        std::cout << '#';
+    } else{
+        std::cout << ' ' ;
+    }
+    }
+        std::cout << std::endl;
+
+}
 }
